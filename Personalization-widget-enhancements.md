@@ -14,7 +14,8 @@ Added color contrast adjustment
 
 Improved overall styling of the widget
 
-<img width="428" height="756" alt="Screenshot 2025-07-19 at 11 29 37 PM" src="https://github.com/user-attachments/assets/30dd0fc5-bba6-4faa-aac0-69b3ab99a33c" />
+<img width="299" height="757" alt="Screenshot 2025-07-20 at 5 19 58 PM" src="https://github.com/user-attachments/assets/53ddaa5e-f007-4b13-8e49-33dd1f1d696d" />
+
 
 
 Made widget contents scrollable on smaller screens. 
