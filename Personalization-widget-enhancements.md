@@ -25,7 +25,7 @@ Made widget contents scrollable on smaller screens.
 
 Enhanced the example page with additional elements and colors for better testing.
 
-<img width="1101" height="775" alt="Screenshot 2025-07-19 at 11 17 01 PM" src="https://github.com/user-attachments/assets/aeb847d5-2423-4c54-b60e-b4e54032ec4a" />
+<img alt="Screenshot 2025-07-19 at 11 17 01 PM" src="https://github.com/user-attachments/assets/aeb847d5-2423-4c54-b60e-b4e54032ec4a" />
 
 
 
